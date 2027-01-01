@@ -18,5 +18,6 @@ public class bankAccountEligibility {
             System.out.println("Ineligible");
         }
 
+        input.close();
     }
 }
