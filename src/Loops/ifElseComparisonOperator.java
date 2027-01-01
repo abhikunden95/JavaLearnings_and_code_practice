@@ -17,13 +17,11 @@ public class ifElseComparisonOperator {
         if (statusCode == 200) {
             System.out.println ("PASS");
         }
-        else if (statusCode == 401) {
-            if (logInAttempts == lockOutLimits) {
+        else if (statusCode == 401 && logInAttempts == lockOutLimits) {
                 System.out.println ("LOCKED");
-            }
-            else {
-                System.out.println ("RETRY");
-            }
+        }
+        else if (statusCode == 401 && logInAttempts < lockOutLimits) {
+            System.out.println ("RETRY");
         }
         else {
             System.out.println ("ERROR: unexpected status");
