@@ -11,7 +11,7 @@ public class ifElseAssignmentOperator {
         boolean hasAtSign = true;
         boolean emailOk;
 
-        if (emailOk = hasAtSign) {
+        if (emailOk = true) {
             System.out.println ("Email Accepted");
         }
         else {
