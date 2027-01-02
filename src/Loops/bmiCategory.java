@@ -22,19 +22,19 @@ public class bmiCategory {
             return;
         }
 
-        Double computeBMI = weight/(height * height);
+        Double computeBMI = (weight/(height * height));
 
         if (computeBMI < 18.5) {
-            System.out.println("Underweight");
+            System.out.println("Underweight - " + String.format("%.2f", computeBMI));
         }
         else if (computeBMI > 18.5 && computeBMI < 25) {
-            System.out.println("Normal");
+            System.out.println("Normal - " + String.format("%.2f", computeBMI));
         }
         else if (computeBMI > 25 && computeBMI < 30) {
-            System.out.println("Overweight");
+            System.out.println("Overweight - " + String.format("%.2f", computeBMI));
         }
         else {
-            System.out.println("Obese");
+            System.out.println("Obese - " +  String.format("%.2f", computeBMI));
         }
     }
 }
