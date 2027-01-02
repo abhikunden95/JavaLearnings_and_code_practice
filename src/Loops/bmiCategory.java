@@ -36,5 +36,7 @@ public class bmiCategory {
         else {
             System.out.println("Obese - " +  String.format("%.2f", computeBMI));
         }
+
+        input.close();
     }
 }
